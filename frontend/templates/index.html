@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Meridian Wealth Assistant</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+    <main class="page">
+        <section class="chat-card">
+            <header class="chat-header">
+                <h1>Meridian Wealth Assistant</h1>
+                <p>PDF Policy RAG + SQLite Portfolio Database + OpenAI LLM</p>
+            </header>
+
+            <section id="chatWindow" class="chat-window">
+                <div class="message bot">
+Ask about policy documents or client portfolio data.
+
+Examples:
+- What is the asset allocation for a moderate profile?
+- What are the holdings for CLT-001?
+- Explain rebalancing thresholds.
+                </div>
+            </section>
+
+            <form id="chatForm" class="chat-form">
+                <input id="clientId" type="text" placeholder="Optional client ID e.g. CLT-001">
+                <textarea id="message" placeholder="Ask your question here..." required></textarea>
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+    <script src="/static/js/chat.js"></script>
+</body>
+</html>

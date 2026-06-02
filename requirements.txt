@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+jinja2
+python-dotenv
+pydantic
+chromadb
+langchain
+langchain-openai
+openai
+pypdf

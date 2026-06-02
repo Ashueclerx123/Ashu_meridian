@@ -1,0 +1,167 @@
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+credentials.json
+aws-credentials
+**/secrets/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg
+*.egg-info/
+build/
+dist/
+.eggs/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+htmlcov/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+.virtual_documents/
+.jupyter/
+
+# Local data / scratch (generated at runtime)
+chroma/
+chroma_db/
+faiss_index/
+banking_faiss_index/
+*.index
+chat_data.json
+local_storage/
+artifacts/
+runs/
+logs/
+*.log
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.history/
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Internal program-management materials (NOT for trainees)
+.quiz/
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Build / tooling artifacts
+output/
+BUILD_LOG.md
+
+
+# other instructor-only folders
+.quiz/
+BUILD_STATUS.md
+
+# Environment files
+.env
+*.env
+.pam
+.my
+
+# Python virtual environment
+training_env/
+venv/
+.env/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Chroma / generated vector DB
+vector_db/chroma/
+
+# Optional: ignore local SQLite DB if it contains private data
+# vector_db/meridian_wealth.db
+
+# Secrets / environment files
+.env
+*.env
+.pam
+.my
+*.pem
+*.key
+
+# Virtual environments
+training_env/
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*$py.class
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Chroma generated vector DB
+vector_db/chroma/
+
+# SQLite DB contains private/local client data
+vector_db/meridian_wealth.db
